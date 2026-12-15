@@ -54,9 +54,9 @@ Explore skill demand, plan a career path and compare training capacity in a priv
 </picture>
 
 <!-- STATS:START -->
-Public repositories — · Followers — · Public repository stars — · Contributions over the last year —
+Public repositories 3 · Followers 3 · Public repository stars 10 · Contributions over the last year 15
 
-Awaiting first GitHub Actions run.
+Updated 2026-12-15 UTC
 <!-- STATS:END -->
 
 <picture>
