@@ -40,3 +40,7 @@ python scripts/check_links.py
 ```
 
 The sample is artificial test data and is never used by the scheduled workflow or committed to the displayed metrics. First live generation and GitHub's final README rendering must be checked after publication.
+
+## Profile refinement
+
+Project selection was checked against the public repository list. CodeTrace and SkillSignal have documented functionality and published demos. Empty repositories and this profile are excluded. Project technology chips reflect SkillSignal/package.json, not claimed expertise. Current streak uses consecutive active UTC dates ending today or yesterday, within the returned calendar. Contributions outside that calendar are not included. All project card titles and descriptions also appear as ordinary README text.

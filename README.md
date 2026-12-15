@@ -2,12 +2,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="AYM404 — [Your role / one-line tagline]" width="800">
+  <img src="assets/banner-light.svg" alt="AYM404 — Selected projects · code &amp; tools" width="800">
 </picture>
 
 # AYM404
 
-[Your role / one-line tagline]
+Selected projects · code &amp; tools
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
@@ -18,12 +18,21 @@ Explore my projects and recent work.
 
 ## About
 
-[Add one factual sentence about yourself.]
-[Add one factual sentence about what you build.]
+My public projects include CodeTrace, for competitive programming practice, and SkillSignal, for exploring labour market data.
+Both projects have browser-based demos linked below.
 
 **Looking for** · [Jobs / internships / freelance clients]
 
 ## Featured projects
+
+Selected from public repositories with working demos and documented functionality. The profile repository and empty repositories are excluded.
+
+<a href="https://github.com/AYM404/CodeTrace">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/codetrace-dark.svg">
+  <img src="assets/codetrace-light.svg" alt="CodeTrace project card" width="800">
+</picture>
+</a>
 
 ### [CodeTrace](https://github.com/AYM404/CodeTrace)
 
@@ -31,30 +40,37 @@ Explore my projects and recent work.
 
 CodeTrace helps competitive programmers find mistakes in a solution and see which errors keep coming back.
 
+<a href="https://github.com/AYM404/SkillSignal">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skillsignal-dark.svg">
+  <img src="assets/skillsignal-light.svg" alt="SkillSignal project card" width="800">
+</picture>
+</a>
+
 ### [SkillSignal](https://github.com/AYM404/SkillSignal)
 
 [Live demo](https://aym404.github.io/SkillSignal/)
 
 Explore skill demand, plan a career path and compare training capacity in a private, offline-ready web app.
 
-## Stack
+## Project technologies
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" alt="[Add the technologies you actually use]" width="800">
+  <img src="assets/stack-light.svg" alt="React, TypeScript and Vite — verified in SkillSignal/package.json" width="800">
 </picture>
 
-[Add the technologies you actually use.]
+React · TypeScript · Vite. These technologies are present in [SkillSignal’s package.json](https://github.com/AYM404/SkillSignal/blob/main/package.json). This section describes repository technology, without implying a proficiency level.
 
 ## Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="Live GitHub metrics. Dashes until the first workflow run. Accessible numbers are provided below." width="800">
+  <img src="assets/stats-light.svg" alt="GitHub activity and current contribution streak. The same numbers appear as text below." width="800">
 </picture>
 
 <!-- STATS:START -->
-Public repositories 3 · Followers 3 · Public repository stars 10 · Contributions over the last year 15
+Current streak 4 days (UTC, visible calendar) · Public repositories 4 · Followers 3 · Public repository stars 10 · Contributions over the last year 15
 
 Updated 2026-12-15 UTC
 <!-- STATS:END -->
@@ -65,7 +81,7 @@ Updated 2026-12-15 UTC
 </picture>
 
 The contribution snake follows active days in the GitHub contribution calendar.
-It appears after the first workflow run. Motion stops when reduced motion is enabled.
+Motion stops when reduced motion is enabled.
 
 ## Contact
 
