@@ -18,7 +18,7 @@ Explore my projects and recent work.
 
 ## About
 
-My public projects include CodeTrace, for competitive programming practice, and SkillSignal, for exploring labour market data.
+My public projects include BugLens, for competitive programming practice, and SkillSignal, for exploring labour market data.
 Both projects have browser-based demos linked below.
 
 **Looking for** · [Jobs / internships / freelance clients]
@@ -27,18 +27,18 @@ Both projects have browser-based demos linked below.
 
 Selected from public repositories with working demos and documented functionality. The profile repository and empty repositories are excluded.
 
-<a href="https://github.com/AYM404/CodeTrace">
+<a href="https://github.com/AYM404/BugLens">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/codetrace-dark.svg">
-  <img src="assets/codetrace-light.svg" alt="CodeTrace project card" width="800">
+  <img src="assets/codetrace-light.svg" alt="BugLens project card" width="800">
 </picture>
 </a>
 
-### [CodeTrace](https://github.com/AYM404/CodeTrace)
+### [BugLens](https://github.com/AYM404/BugLens)
 
-[Live demo](https://aym404.github.io/CodeTrace/)
+[Live demo](https://aym404.github.io/BugLens/)
 
-CodeTrace helps competitive programmers find mistakes in a solution and see which errors keep coming back.
+BugLens helps competitive programmers find mistakes in a solution and see which errors keep coming back.
 
 <a href="https://github.com/AYM404/SkillSignal">
 <picture>
