@@ -38,7 +38,11 @@ def render(data, out):
         streak=current_streak(data.get('weeks',[])) if data.get('weeks') else None
         text+=f'<text x="32" y="158" font-size="16">Current streak · {str(streak)+" days" if streak is not None else "—"}</text><text x="32" y="184" font-size="12" class="muted">UTC calendar · today may remain open · visible contribution history</text>'
         items['stats']=svg(text,dark,208)
-        for name,title,description in [('codetrace','CodeTrace','Competitive programming · code review and practice history'),('skillsignal','SkillSignal','Labour market intelligence · skills and training capacity')]:
+        for name,title,description in [
+            ('distrobridge','DistroBridge','Linux package translation · system inventory and migration profiles'),
+            ('codetrace','CodeTrace','Competitive programming · code review and practice history'),
+            ('skillsignal','SkillSignal','Labour market intelligence · skills and training capacity'),
+        ]:
             items[name]=svg(f'<text x="32" y="40" font-size="12" class="accent">SELECTED PROJECT</text><text x="32" y="81" font-size="28" font-weight="700">{title}</text><text x="32" y="116" font-size="16" class="muted">{description}</text><path d="M730 40h20v20m-20 0 20-20" fill="none" stroke="#9460dc" stroke-width="2"/>',dark,150)
         weeks=data.get('weeks',[])
         cells=''

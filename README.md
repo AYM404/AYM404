@@ -18,14 +18,24 @@ Explore my projects and recent work.
 
 ## About
 
-My public projects include BugLens, for competitive programming practice, and SkillSignal, for exploring labour market data.
-Both projects have browser-based demos linked below.
+I build tools for switching Linux distributions, practicing competitive programming and exploring labour market data.
 
 **Looking for** · [Jobs / internships / freelance clients]
 
 ## Featured projects
 
-Selected from public repositories with working demos and documented functionality. The profile repository and empty repositories are excluded.
+<a href="https://github.com/AYM404/DistroBridge">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/distrobridge-dark.svg">
+  <img src="assets/distrobridge-light.svg" alt="DistroBridge project card" width="800">
+</picture>
+</a>
+
+### [DistroBridge](https://github.com/AYM404/DistroBridge)
+
+[Try the translator](https://aym404.github.io/DistroBridge/) · [Open System Inventory](https://aym404.github.io/DistroBridge/inventory/)
+
+Switching Linux distributions? Translate package commands, check which of your installed apps are available on the new system and export a migration profile. Your inventory stays on your device.
 
 <a href="https://github.com/AYM404/BugLens">
 <picture>
