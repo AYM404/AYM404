@@ -95,6 +95,8 @@ Motion stops when reduced motion is enabled.
 
 ## Contact
 
+LinkedIn · [Ayush Maharana](https://www.linkedin.com/in/ayushmaharana/)
+
 Email · [aym9649@gmail.com](mailto:aym9649@gmail.com)
 
 </div>
