@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 80" role="img" aria-label="AYM404 profile graphic"><style>text{font-family:Arial,sans-serif;fill:#fafafa}.muted{fill:#b6b6c4}.accent{fill:#9460dc}.reveal{animation:reveal 1.8s steps(38,end) 1}@keyframes reveal{from{width:0}to{width:736px}}@media(prefers-reduced-motion:reduce){.reveal{animation:none}}</style><rect width="800" height="80" rx="16" fill="#101014"/><defs><clipPath id="reveal"><rect class="reveal" width="736" height="80"/></clipPath></defs><text x="32" y="47" font-size="19" clip-path="url(#reveal)">Explore my projects and recent work.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 80" role="img" aria-label="AYM404 profile graphic">
+<defs><linearGradient id="panel" x2="95%" y2="35%"><stop offset="0%" stop-color="#303842"/><stop offset="32%" stop-color="#151a20"/><stop offset="65%" stop-color="#0b0e12"/><stop offset="100%" stop-color="#262e37"/></linearGradient><linearGradient id="chrome" x2="0%" y2="100%"><stop offset="0%" stop-color="#697584"/><stop offset="19%" stop-color="#edf4fc"/><stop offset="35%" stop-color="#ffffff"/><stop offset="49%" stop-color="#95a3b4"/><stop offset="51%" stop-color="#3d4756"/><stop offset="68%" stop-color="#8997a7"/><stop offset="86%" stop-color="#faffff"/><stop offset="100%" stop-color="#798697"/></linearGradient><linearGradient id="rim" x2="100%" y2="12%"><stop offset="0%" stop-color="#697584"/><stop offset="19%" stop-color="#edf4fc"/><stop offset="35%" stop-color="#ffffff"/><stop offset="49%" stop-color="#95a3b4"/><stop offset="51%" stop-color="#3d4756"/><stop offset="68%" stop-color="#8997a7"/><stop offset="86%" stop-color="#faffff"/><stop offset="100%" stop-color="#798697"/></linearGradient><clipPath id="frame"><rect width="800" height="80" rx="16"/></clipPath></defs>
+<style>
+text{font-family:Arial,sans-serif;fill:#f4f7fb}.muted{fill:#bbc5cf}.accent{fill:#dbe4ef;font-weight:bold;letter-spacing:1px}
+.reveal{animation:reveal 1.8s steps(38,end) 1}@keyframes reveal{from{width:0}to{width:736px}}@media(prefers-reduced-motion:reduce){.reveal{animation:none}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="800" height="80" fill="url(#panel)"/>
+<defs><clipPath id="reveal"><rect class="reveal" width="736" height="80"/></clipPath></defs><text x="32" y="47" font-size="19" clip-path="url(#reveal)">Explore my projects and recent work.</text>
+</g>
+<rect x=".75" y=".75" width="798.5" height="78.5" rx="15.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+</svg>

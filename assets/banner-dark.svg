@@ -1,1 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" role="img" aria-label="AYM404 profile graphic"><style>text{font-family:Arial,sans-serif;fill:#fafafa}.muted{fill:#b6b6c4}.accent{fill:#9460dc}</style><rect width="800" height="180" rx="16" fill="#101014"/><rect x="32" y="32" width="4" height="116" rx="2" fill="#9460dc"/><text x="60" y="88" font-size="38" font-weight="700">AYM404</text><text x="60" y="126" font-size="18" class="muted">Selected projects · code &amp; tools</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" role="img" aria-label="AYM404 profile graphic">
+<defs><linearGradient id="panel" x2="95%" y2="35%"><stop offset="0%" stop-color="#303842"/><stop offset="32%" stop-color="#151a20"/><stop offset="65%" stop-color="#0b0e12"/><stop offset="100%" stop-color="#262e37"/></linearGradient><linearGradient id="chrome" x2="0%" y2="100%"><stop offset="0%" stop-color="#697584"/><stop offset="19%" stop-color="#edf4fc"/><stop offset="35%" stop-color="#ffffff"/><stop offset="49%" stop-color="#95a3b4"/><stop offset="51%" stop-color="#3d4756"/><stop offset="68%" stop-color="#8997a7"/><stop offset="86%" stop-color="#faffff"/><stop offset="100%" stop-color="#798697"/></linearGradient><linearGradient id="rim" x2="100%" y2="12%"><stop offset="0%" stop-color="#697584"/><stop offset="19%" stop-color="#edf4fc"/><stop offset="35%" stop-color="#ffffff"/><stop offset="49%" stop-color="#95a3b4"/><stop offset="51%" stop-color="#3d4756"/><stop offset="68%" stop-color="#8997a7"/><stop offset="86%" stop-color="#faffff"/><stop offset="100%" stop-color="#798697"/></linearGradient><linearGradient id="ink" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="46%" stop-color="#e6edf6"/><stop offset="49%" stop-color="#a6b3c3"/><stop offset="80%" stop-color="#ffffff"/><stop offset="100%" stop-color="#adbaca"/></linearGradient><clipPath id="frame"><rect width="800" height="180" rx="16"/></clipPath></defs>
+<style>
+text{font-family:Arial,sans-serif;fill:#f4f7fb}.muted{fill:#bbc5cf}.accent{fill:#dbe4ef;font-weight:bold;letter-spacing:1px}
+
+@media (prefers-reduced-motion:no-preference){
+  .shine{animation:polish 6s ease-in-out infinite}
+  @keyframes polish{0%{transform:translateX(0)}55%,100%{transform:translateX(1120px)}}
+}.title{fill:url(#ink);letter-spacing:-2px}
+</style>
+<g clip-path="url(#frame)">
+<rect width="800" height="180" fill="url(#panel)"/>
+
+<defs>
+  <linearGradient id="glint">
+    <stop stop-color="white" stop-opacity="0"/>
+    <stop offset=".49" stop-color="white" stop-opacity=".12"/>
+    <stop offset=".56" stop-color="white" stop-opacity=".44"/>
+    <stop offset="1" stop-color="white" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<path d="M380 204 C570 192 559 -72 846 15 L846 85 C625 -46 586 204 380 204Z" fill="url(#rim)"/>
+<path d="M402 -26 C583 -8 604 205 845 72 L854 161 C619 268 564 31 402 -26Z" fill="url(#chrome)" stroke="url(#rim)"/>
+<path d="M425 212 C647 148 693 -35 838 7 L836 34 C660 -24 632 178 425 212Z" fill="url(#rim)"/>
+<path d="M421 188 Q545 159 600 45 T817 -45 M459 -18 C610 26 626 221 840 158" fill="none" stroke="url(#rim)" opacity=".8"/>
+<rect x="32" y="35" width="5" height="110" rx="2" fill="url(#chrome)"/>
+<text x="58" y="96" font-size="66" font-weight="900" class="title">AYM404</text>
+<text x="61" y="132" font-size="18" class="muted">Selected projects · code &amp; tools</text>
+<g class="shine"><rect x="-210" width="200" height="180" transform="skewX(-22)" fill="url(#glint)"/></g>
+
+</g>
+<rect x=".75" y=".75" width="798.5" height="178.5" rx="15.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+</svg>

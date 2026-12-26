@@ -87,7 +87,7 @@ Updated 2026-12-26 UTC
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <img src="assets/snake-light.svg" alt="Contribution snake over the last year. Purple cells represent days with contributions." width="800">
+  <img src="assets/snake-light.svg" alt="Contribution snake over the last year. Contrasting silver and graphite cells represent days with contributions." width="800">
 </picture>
 
 The contribution snake follows active days in the GitHub contribution calendar.
