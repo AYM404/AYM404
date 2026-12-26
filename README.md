@@ -95,10 +95,6 @@ Motion stops when reduced motion is enabled.
 
 ## Contact
 
-LinkedIn · [Add LinkedIn URL]
-
-Email · [Add contact email]
-
-Portfolio · [Add portfolio URL or write none]
+Email · [aym9649@gmail.com](mailto:aym9649@gmail.com)
 
 </div>
